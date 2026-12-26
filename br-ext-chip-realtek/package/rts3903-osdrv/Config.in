@@ -1,0 +1,4 @@
+config BR2_PACKAGE_RTS3903_OSDRV
+	bool "rts3903-osdrv"
+	help
+	  Realtek RTS3903 camera SoC drivers (WIP / vendor kernel).
